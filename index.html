@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이지훈 | The Trading Chef Portfolio</title>
+    <meta name="description" content="주식과 요리를 사랑하는 고3 이지훈의 포트폴리오입니다. 분석적인 시각과 창의적인 감각의 조화를 만나보세요.">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <nav>
+        <div class="nav-content">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#stocks" class="nav-link">Stocks</a>
+            <a href="#cooking" class="nav-link">Cooking</a>
+            <a href="#about" class="nav-link">About</a>
+        </div>
+    </nav>
+
+    <header id="home">
+        <h1 class="hero-title">The Trading Chef</h1>
+        <p class="hero-subtitle">데이터의 흐름을 읽고, 미각의 조화를 창조하며 미래를 설계하는 고등학교 3학년 이지훈입니다.</p>
+    </header>
+
+    <section id="stocks">
+        <div class="section-grid reveal">
+            <div class="glass-card">
+                <span class="passion-tag tag-stock">Analysis & Insight</span>
+                <h2>시장이라는 거대한 도서관</h2>
+                <p>
+                    저에게 주식은 단순한 투자가 아닌, 세상을 읽는 가장 빠른 방법입니다. 
+                    숫자 뒤에 숨겨진 기업의 가치와 매일 변하는 경제의 흐름을 분석하며 성장의 즐거움을 배웁니다.
+                    고3이라는 바쁜 시기에도 시장의 흐름을 놓치지 않는 '끈기'와 '분석력'은 저의 가장 큰 자산입니다.
+                </p>
+                <div class="skills">
+                    <span class="passion-tag tag-stock">기업 분석</span>
+                    <span class="passion-tag tag-stock">트렌드 예측</span>
+                    <span class="passion-tag tag-stock">포트폴리오 관리</span>
+                </div>
+            </div>
+            <div class="visual-container">
+                <img src="stock_market_visual.png" alt="Stock Market Analysis">
+            </div>
+        </div>
+    </section>
+
+    <section id="cooking">
+        <div class="section-grid reveal">
+            <div class="visual-container">
+                <img src="creative_cooking_visual.png" alt="Creative Cooking">
+            </div>
+            <div class="glass-card">
+                <span class="passion-tag tag-cooking">Art & Detail</span>
+                <h2>0.1g의 섬세함, 요리</h2>
+                <p>
+                    재질의 조화와 열의 세기, 정확한 타이밍이 만나 하나의 완성된 요리가 될 때 가장 큰 성취감을 느낍니다.
+                    주방에서의 요리는 저에게 '정교함'과 '기다림'의 미학을 알려주었습니다. 
+                    누군가를 위해 요리하는 그 과정 속에서 저는 세심한 관찰력과 정성을 키워가고 있습니다.
+                </p>
+                <div class="skills">
+                    <span class="passion-tag tag-cooking">레시피 개발</span>
+                    <span class="passion-tag tag-cooking">플레이팅</span>
+                    <span class="passion-tag tag-cooking">재료 본연의 맛</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="glass-card reveal" style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <h2>데이터와 감각의 교차점</h2>
+            <p>
+                주식 시장의 냉철한 '분석'과 요리 현장의 뜨거운 '열정'. 
+                전혀 다른 두 분야처럼 보이지만, 저는 이 둘의 공통 분모인 '정밀함'과 '도전 정신'을 사랑합니다. 
+                현재는 입시를 준비하는 고등학생이지만, 머지않아 저만의 레시피로 세상을 더 풍요롭게 만드는 혁신가가 되고 싶습니다.
+            </p>
+            <div style="margin-top: 2rem;">
+                <p style="font-size: 0.9rem; letter-spacing: 2px;">JIHUN LEE • SENIOR HIGH SCHOOL STUDENT</p>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 4rem; text-align: center; color: var(--text-dim); font-size: 0.9rem;">
+        &copy; 2024 Created by Antigravity for Jihun Lee
+    </footer>
+
+    <script>
+        // Scroll Animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                } else {
+                    reveals[i].classList.remove("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        // Initial check
+        reveal();
+    </script>
+</body>
+</html>
